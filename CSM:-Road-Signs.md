@@ -4,6 +4,8 @@
 # Block Information
 
 ## Sign Pole
+### Image
+COMING SOON
 ### Block ID
 csm:signpost
 ### Purpose
