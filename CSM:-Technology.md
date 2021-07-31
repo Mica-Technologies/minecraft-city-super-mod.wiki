@@ -4,6 +4,8 @@
 # Block Information
 
 ## TP-Link Omada EAP225
+### Image
+COMING SOON
 ### Block ID
 csm:waptpl225
 ### Purpose
