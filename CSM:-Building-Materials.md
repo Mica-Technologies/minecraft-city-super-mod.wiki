@@ -4,6 +4,8 @@
 # Block Information
 
 ## Black Metal
+### Image
+COMING SOON
 ### Block ID
 csm:blackmetal
 ### Purpose
