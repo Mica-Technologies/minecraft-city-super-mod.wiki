@@ -9,4 +9,4 @@ csm:blackmetal
 ### Purpose
 Decorative block based on black metal
 ### Details
-Decorative only
+None
