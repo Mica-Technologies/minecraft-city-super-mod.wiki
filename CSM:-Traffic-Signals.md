@@ -4,6 +4,8 @@
 # Block Information
 
 ## Traffic Signal Controller
+### Image
+COMING SOON
 ### Block ID
 csm:signalcontroller
 ### Purpose
