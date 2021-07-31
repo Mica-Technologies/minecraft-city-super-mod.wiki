@@ -4,6 +4,8 @@
 # Block Information
 
 ## Kidde Smoke Alarm
+### Image
+COMING SOON
 ### Block ID
 csm:kiddesmoke
 ### Purpose
