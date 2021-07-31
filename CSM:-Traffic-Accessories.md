@@ -4,6 +4,8 @@
 # Block Information
 
 ## Freeway Call Box
+### Image
+COMING SOON
 ### Block ID
 csm:freewaycallbox
 ### Purpose
