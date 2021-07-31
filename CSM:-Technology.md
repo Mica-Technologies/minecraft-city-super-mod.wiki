@@ -9,4 +9,4 @@ csm:waptpl225
 ### Purpose
 Decorative block based on the TP-Link Omada EAP225 Wireless Access Point
 ### Details
-Decorative only
+None
