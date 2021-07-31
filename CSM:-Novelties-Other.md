@@ -4,6 +4,8 @@
 # Block Information
 
 ## Hand Dryer
+### Image
+COMING SOON
 ### Block ID
 csm:hd
 ### Purpose
