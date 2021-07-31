@@ -4,6 +4,8 @@
 # Block Information
 
 ## Air Return 1 (White)
+### Image
+COMING SOON
 ### Block ID
 csm:art1
 ### Purpose
