@@ -21,7 +21,7 @@ To ensure the safety of players and developers, please take note of the followin
       locations may put yourself, your computer, and/or your network at risk._
 
 To see the full list of official locations and guidelines, please refer to the
-[Player and Developer Safety](Player-Safety.md) page.
+[Player and Developer Safety](https://github.com/Mica-Technologies/minecraft-city-super-mod/wiki/Player-Safety) page.
 
 ## Download
 
